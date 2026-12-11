@@ -32,7 +32,7 @@
 
   // Tamaño y opacidad fijos; left/top se calculan al aplicar
   const ESTILOS_FIJOS = {
-    width: "935px",
+    width: "950px",
     height: "840px",
     opacity: "0.9",
   };
