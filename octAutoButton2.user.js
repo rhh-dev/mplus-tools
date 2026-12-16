@@ -1,5 +1,5 @@
 // ==UserScript==
-// @name         autoExportOct_button
+// @name         autoExportOct_button_2
 // @namespace    http://tampermonkey.net/
 // @version      1.8
 // @description  Exporta automaticamente las capturas de oct
