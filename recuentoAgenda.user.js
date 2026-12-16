@@ -23,7 +23,7 @@
   
   const ID = 'recuento-tipos';
   // La web es Angular (cambia de URL sin recargar), así que la ruta se comprueba en cada uso
-  const RUTA = /^\/mplus\/app\/userappointmentslist\/[a-z]+\/?$/i;
+  const RUTA = /^\/mplus\/app\/userappointmentslist\/[^/]+\/?$/i;
   const rutaValida = () => RUTA.test(location.pathname);
 
   function contarTipos() {
